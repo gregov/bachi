@@ -230,3 +230,13 @@ Que falte una versión no es un error: si solo publicas la versión española, l
 ## Previsualizar en tu ordenador (opcional)
 
 Para quien se maneje con una terminal: en la carpeta de la web, `node render.js` genera las páginas en `pages/`, y `node render.js --check` comprueba los archivos sin generar nada. Después, abre `pages/es/fiches/index.html` en un navegador.
+
+## Modificar una ficha o un quiz existente
+
+1. **Localiza el archivo** dentro de `fiches/` o `quizz/` según la materia y el tema (por ejemplo, `fiches/histoire/transicion.es.md`).
+2. **Abre el archivo en GitHub** y haz clic en el icono del lápiz (**Edit this file**) para cambiar el encabezado (`---`) o el contenido.
+3. **Revisa el otro idioma**: editar `archivo.es.md` no actualiza `archivo.fr.md` automáticamente; abre también la versión francesa si cambia el sentido o la estructura.
+4. **Guarda (*Commit changes*)**: la web se regenera automáticamente, o comprueba en local con `node render.js --check` y `node render.js`.
+
+- **Cambiar el orden**: ajusta el valor `ordre:` en el encabezado de la ficha o del quiz.
+- **Renombrar un archivo**: evita cambiar el nombre de un archivo ya enlazado sin revisar antes las referencias (`quiz:`, `fiche:` o enlaces relativos) que apuntan a él.

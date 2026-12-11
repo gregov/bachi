@@ -230,3 +230,14 @@ Une version manquante n'est pas une erreur : si tu publies seulement la version 
 ## Prévisualiser sur son ordinateur (facultatif)
 
 Pour qui est à l'aise avec un terminal : dans le dossier du site, `node render.js` génère les pages dans `pages/`, et `node render.js --check` vérifie les fichiers sans rien générer. Ouvre ensuite `pages/fr/fiches/index.html` dans un navigateur.
+
+
+## Modifier une fiche ou un quiz existant
+
+1. **Retrouve le fichier** dans `fiches/` ou `quizz/` selon la matière et le thème (par exemple `fiches/histoire/transicion.fr.md`).
+2. **Ouvre le fichier sur GitHub** et clique sur l'icône crayon (**Edit this file**) pour modifier l'en-tête (`---`) ou le corps du texte.
+3. **Pense à la seconde langue** : modifier `fichier.fr.md` ne met pas à jour `fichier.es.md` automatiquement ; ouvre aussi la version espagnole si le sens ou la structure change.
+4. **Enregistre (*Commit changes*)** : le site se régénère automatiquement, ou vérifie localement avec `node render.js --check` puis `node render.js`.
+
+- **Changer l'ordre d'affichage** : ajuste la valeur `ordre:` dans l'en-tête de la fiche ou du quiz concerné.
+- **Renommer un fichier** : évite de renommer un fichier déjà partagé sans vérifier les liens (`quiz:`, `fiche:` ou liens relatifs) qui pointent vers lui.
